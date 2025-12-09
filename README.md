@@ -1,1 +1,1 @@
-# yatra-pro
+# yatracost-pro
